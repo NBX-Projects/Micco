@@ -17,12 +17,11 @@ Micco is a real-time communication platform developed and operated by **NBX Proj
 - **Profile & Content:** Profile details (display name, avatar, banner, bio, custom status), chat messages, direct messages, uploaded images, server hubs, events, and moderation reports.
 - **Real-Time Voice, Video & Screen Sharing:** Voice, camera video (via LiveKit SFU), and screen sharing streams are transmitted in real time. **We do not record, store, or monitor audio or video streams.**
 - **Audit & Connection Logs:** Technical device/connection metadata, IP addresses, user agents, and security/moderation audit events.
-- **Usage Analytics (Microsoft Clarity):** On the official landing page, Web app, and mobile apps, we use **Microsoft Clarity** to understand product usage and diagnose UI/stability issues. Self-hosted instances controlled by third parties do not send analytics to NBX Projects.
 
 ---
 
 ## 3. Data Sharing & Sovereignty
-- **Service Providers:** We share only the minimum data required with infrastructure providers that help operate the official service (hosting, image storage, transactional email delivery, and usage analytics). Some providers may process data outside Brazil.
+- **Service Providers:** We share only the minimum data required with infrastructure providers that help operate the official service (hosting, image storage, and transactional email delivery). Some providers may process data outside Brazil.
 - **No Ad Monetization:** We do not sell, rent, or monetize personal user data, nor use your content for advertising.
 - **Legal Compliance:** Data may be disclosed to competent authorities only when strictly required by law.
 - **Self-Hosting:** Organizations and users hosting their own Micco backend and database retain full data sovereignty; no data is transmitted to NBX Projects.
